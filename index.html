@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discovery Library</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+.navbar { background: rgba(255,255,255,0.95) !important; backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.1); }
+.navbar-brand { font-weight: 700; font-size: 1.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero-section { min-height: 85vh; display: flex; align-items: center; justify-content: center; color: white; text-align: center; padding: 40px 20px; }
+.hero-content h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+.hero-content p { font-size: 1.3rem; margin-bottom: 40px; opacity: 0.95; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
+.btn-group-hero { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+.btn-group-hero .btn { padding: 12px 30px; font-size: 1rem; font-weight: 600; border-radius: 50px; transition: all 0.3s ease; }
+.btn-admin { background: #fff; color: #667eea; border: none; }
+.btn-admin:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(0,0,0,0.2); background: #f0f0f0; }
+.btn-client { background: #10b981; color: white; border: none; }
+.btn-client:hover { background: #059669; transform: translateY(-3px); box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 50px; }
+.feature-card { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(10px); border-radius: 15px; padding: 25px; text-align: center; transition: all 0.3s ease; }
+.feature-card:hover { background: rgba(255,255,255,0.2); transform: translateY(-5px); }
+.feature-card i { font-size: 2.5rem; margin-bottom: 15px; color: #10b981; }
+.feature-card h5 { font-weight: 700; margin-top: 10px; }
+.footer { background: rgba(0,0,0,0.3); color: white; padding: 30px 20px; text-align: center; margin-top: 50px; }
+@media (max-width: 768px) { 
+  .hero-content h1 { font-size: 2rem; } 
+  .hero-content p { font-size: 1rem; }
+  .btn-group-hero { flex-direction: column; }
+  .btn-group-hero .btn { width: 100%; }
+}
+</style>
+<link href="styles.css" rel="stylesheet"></head><body data-page="index">
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><i class="fas fa-book-open"></i> Discovery Library</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-section">
+  <div class="hero-content">
+    <h1>Welcome to Discovery Library</h1>
+    <p>Your Gateway to Knowledge and Imagination</p>
+    
+    <div class="btn-group-hero">
+      <a class="btn btn-admin" href="admin-login.html"><i class="fas fa-sign-in-alt"></i> Admin Login</a>
+      <a class="btn btn-admin" href="admin-signup.html"><i class="fas fa-user-plus"></i> Admin Register</a>
+      <a class="btn btn-client" href="client-login.html"><i class="fas fa-sign-in-alt"></i> Member Login</a>
+      <a class="btn btn-client" href="client-signup.html"><i class="fas fa-user-plus"></i> Join Now</a>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <i class="fas fa-book"></i>
+        <h5>Browse Books</h5>
+        <p>Discover thousands of titles</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-exchange-alt"></i>
+        <h5>Easy Borrowing</h5>
+        <p>Quick checkout process</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-redo-alt"></i>
+        <h5>Renewals</h5>
+        <p>Extend your borrowing time</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-star"></i>
+        <h5>Ratings</h5>
+        <p>Share your thoughts</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2024 Discovery Library. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body></html>
